@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.21.20-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.20-beta) - 2026-11-30
+
+### 🐛 Bug Fixes
+
+- *(deps)* Upgrade locked packages lacking python 3.15 wheels - ([91a6b02](https://git.teccave.de/tecbeat/mailassist/commit/91a6b024326d1433815b70acc67b609d73a0f567))
+- *(deps)* Set pytest-asyncio default fixture loop scope explicitly - ([0f07e3d](https://git.teccave.de/tecbeat/mailassist/commit/0f07e3d80c2bbb80ca4c43ff65fac0bfd9a64b0a))
+- *(deps)* Combine nested if in spam detection action rebuild - ([daf50d5](https://git.teccave.de/tecbeat/mailassist/commit/daf50d579f36ce5a73d40d6bf902099d90ca8568))
+- *(deps)* Update node.js to v26 - ([5b9f59a](https://git.teccave.de/tecbeat/mailassist/commit/5b9f59a2a35aa23f9de44bda1abaadd3c38ee5b7))
+- *(deps)* Update dependency @hookform/resolvers to v7 - ([a788ea6](https://git.teccave.de/tecbeat/mailassist/commit/a788ea62cc1dfa2bf71f1339403f2091e51e3b13))
+- *(deps)* Update dependency jsdom to v31 - ([72b82d2](https://git.teccave.de/tecbeat/mailassist/commit/72b82d2c7791d3b928e7874bdc162cc97d5f3187))
+- *(deps)* Update dependency vitest to v5.1.2 - ([8d18abf](https://git.teccave.de/tecbeat/mailassist/commit/8d18abf879ba35895ce2eb1a21fb547c80f335ac))
+- *(deps)* Update dependency @testing-library/jest-dom to v8 - ([1b4ed8a](https://git.teccave.de/tecbeat/mailassist/commit/1b4ed8a76d1477603546d8fef4afd9d245105519))
+- *(deps)* Update dependency @testing-library/user-event to v14.6.13 - ([82ef93d](https://git.teccave.de/tecbeat/mailassist/commit/82ef93d24414ae5649cc546052a4d9a187bc9ea5))
+- *(deps)* Update dependency @types/react to v19.3.3 - ([da23cc1](https://git.teccave.de/tecbeat/mailassist/commit/da23cc1cef5a5d2ba04b56b236898b0e0aa8a8c9))
+- *(deps)* Update all non-major dependencies - ([1260df2](https://git.teccave.de/tecbeat/mailassist/commit/1260df295c037969e84ba9ed7b492b4f1e83758d))
+
+### ⚙️ Miscellaneous Tasks
+
+- *(deps)* Regenerate lockfile after renovate fold-in - ([bd26cb1](https://git.teccave.de/tecbeat/mailassist/commit/bd26cb1813cc1c177012fb9df9bb8f16a09ba744))
+
 ## [2.21.19-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.19-beta) - 2026-10-22
 
 ### ⚙️ Miscellaneous Tasks
