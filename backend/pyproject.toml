@@ -6,15 +6,15 @@ requires-python = ">=3.13"
 readme = "README.md"
 
 dependencies = [
-    "fastapi==0.146.0",
-    "uvicorn[standard]==0.54.0",
-    "sqlalchemy[asyncio]==2.1.5",
-    "alembic==1.20.0",
+    "fastapi==0.165.0",
+    "uvicorn[standard]==0.55.0",
+    "sqlalchemy[asyncio]==2.1.9",
+    "alembic==1.20.1",
     "asyncpg==0.32.0",
-    "pydantic==2.14.1",
+    "pydantic==2.14.4",
     "pydantic-settings>=2.9.1",
     "arq>=0.26.1",
-    "httpx==0.28.1",
+    "httpx==0.29.0",
     "cryptography==50.0.2",
     "litellm>=1.67.4",
     "imap-tools>=1.12.0",
@@ -76,6 +76,7 @@ plugins = ["pydantic.mypy"]
 
 [tool.pytest.ini_options]
 asyncio_mode = "auto"
+asyncio_default_fixture_loop_scope = "fixture-scope"
 testpaths = ["tests"]
 filterwarnings = [
     "error",
