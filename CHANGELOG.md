@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.21.22-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.22-beta) - 2026-12-04
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update dependency @testing-library/user-event to v14.6.14 - ([442ee1c](https://git.teccave.de/tecbeat/mailassist/commit/442ee1c5ef521aa0a2350cd033e95e8a5a2cb8ef))
+- *(deps)* Update all non-major dependencies - ([b0d6a34](https://git.teccave.de/tecbeat/mailassist/commit/b0d6a342693501b5fddf34ac8fb523e18f5da2b7))
+
 ## [2.21.21-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.21-beta) - 2026-12-02
 
 ### 🐛 Bug Fixes
