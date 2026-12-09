@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.21.24-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.24-beta) - 2026-12-09
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update all non-major dependencies - ([2bbb54f](https://git.teccave.de/tecbeat/mailassist/commit/2bbb54f18f6da78730818ce34be981a6a3b69e44))
+
 ## [2.21.23-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.23-beta) - 2026-12-07
 
 ### 🐛 Bug Fixes
