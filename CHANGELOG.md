@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.21.25-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.25-beta) - 2026-12-30
+
+### 🐛 Bug Fixes
+
+- *(deps)* Require pytest-asyncio 1.5.0 for the fixture-scope loop option - ([b486e1a](https://git.teccave.de/tecbeat/mailassist/commit/b486e1ad0c421039618fee6c71755cd8fb98b06c))
+- *(deps)* Declare icalendar 7.3.3, its typed API fixes mypy - ([4c54118](https://git.teccave.de/tecbeat/mailassist/commit/4c5411891c1ad38fc1d030eddd2c250c6207487f))
+- *(deps)* Adapt typing to imap-tools 1.17 and mypy 2.5 - ([02aa53b](https://git.teccave.de/tecbeat/mailassist/commit/02aa53bf98b4d451690e9488324eae6d4b48f718))
+- *(deps)* Update dependency cryptography to v51 - ([5ee63ef](https://git.teccave.de/tecbeat/mailassist/commit/5ee63ef30096e03917edf5c26ee5623811625ee1))
+- *(deps)* Update dependency @testing-library/user-event to v14.6.15 - ([8b72a95](https://git.teccave.de/tecbeat/mailassist/commit/8b72a9546aaa4aad502deb3531c0555a0f36a287))
+- *(deps)* Update dependency @types/react to v19.3.4 - ([961c7e2](https://git.teccave.de/tecbeat/mailassist/commit/961c7e27fca472e9e306ac89d2db236090ccde03))
+- *(deps)* Update all non-major dependencies - ([b8ded69](https://git.teccave.de/tecbeat/mailassist/commit/b8ded69a435249e2970d96207f81811504ec4068))
+
 ## [2.21.24-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.24-beta) - 2026-12-09
 
 ### 🐛 Bug Fixes
