@@ -275,7 +275,7 @@ postgresql:
   enabled: true
   image:
     repository: postgres
-    tag: "18-alpine@sha256:4239b4eefbca93fc6c8acc998198c6fdccfdf74d1c05f4aebf882998bdc01411"
+    tag: "18-alpine@sha256:8b91ad9fee480dd9c050dd82285299bd6922db2a7cf19afb00fdb936ec561ce5"
     pullPolicy: IfNotPresent
   auth:
     database: mailer
@@ -323,7 +323,7 @@ valkey:
   enabled: true
   image:
     repository: valkey/valkey
-    tag: "9-alpine@sha256:89a978dab433c98ba6dfcd06cb94a8adb57ccc465306d35e4e03bd3ce5083b66"
+    tag: "9-alpine@sha256:63acba13b60aa26caba528dd1db935fc635607daf043cd49f76162187059784c"
     pullPolicy: IfNotPresent
   config:
     maxmemory: "128mb"
