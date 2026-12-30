@@ -816,7 +816,7 @@ async def fetch_message_ids(
         result: dict[str, str | None] = {}
         try:
             for msg in conn.mailbox.fetch(AND(uid=uid_str), headers_only=True, mark_seen=False):
-                headers: dict[str, tuple[str, ...]] = msg.headers  # type: ignore[assignment]
+                headers: dict[str, tuple[str, ...]] = msg.headers
                 raw_mid = headers.get("message-id")
                 mid = raw_mid[0].strip() if raw_mid else None
                 if msg.uid is not None:

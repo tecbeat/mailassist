@@ -158,7 +158,7 @@ async def _get_sent_message_ids(
                 )
             )
             for msg in messages:
-                in_reply_to = msg.headers.get("in-reply-to", [""])  # type: ignore[no-untyped-call]
+                in_reply_to = msg.headers.get("in-reply-to", [""])
                 # headers returns list of values
                 for val in in_reply_to:
                     msg_id = val.strip().strip("<>")
