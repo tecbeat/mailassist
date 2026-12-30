@@ -76,10 +76,11 @@ async def _get_oidc_config() -> dict[str, Any]:
         async with httpx.AsyncClient() as client:
             resp = await client.get(discovery_url, timeout=10)
             resp.raise_for_status()
-            _oidc_config = resp.json()
+            config: dict[str, Any] = resp.json()
+            _oidc_config = config
             _oidc_config_fetched_at = now
 
-    return _oidc_config
+    return config
 
 
 def _build_authorization_url(
