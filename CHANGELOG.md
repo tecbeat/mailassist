@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [2.21.27-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.27-beta) - 2027-01-01
+
+### 🐛 Bug Fixes
+
+- *(deps)* Update dependency fastapi to v0.170.8 - ([75a2655](https://git.teccave.de/tecbeat/mailassist/commit/75a2655a2c1c473b06a29166a55cda44baf26969))
+
 ## [2.21.26-beta](https://git.teccave.de/tecbeat/mailassist/-/releases/v2.21.26-beta) - 2026-12-31
 
 ### 🐛 Bug Fixes
